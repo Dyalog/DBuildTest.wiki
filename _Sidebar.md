@@ -1,6 +1,5 @@
-* [Compatibility](https://github.com/Dyalog/DBuildTest/wiki/Compatibility)
+* [Compatibility](./Compatibility)
 * DBuild
+  * [Format of a Build-File](./buildfile.md)
 * DTest
-    * Intro
-    * Writing tests
-    
+  * [Writing tests](./dyalogtest.md)
