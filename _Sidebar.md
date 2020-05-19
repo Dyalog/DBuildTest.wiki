@@ -1,5 +1,5 @@
 * [Compatibility](./Compatibility)
 * DBuild
-  * [Format of a Build-File](./buildfile.md)
+  * [Format of a Build-File](./Buildfile)
 * DTest
-  * [Writing tests](./dyalogtest.md)
+  * [Writing tests](./Dyalogtest)
