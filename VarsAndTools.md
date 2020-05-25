@@ -11,8 +11,25 @@ The `path`-variable contains the name of the folder that contains the currently 
 
 ### quiet
 
-This indicates if the `-quiet`-flag was used on the commandline of ]DBuild. You may use it optionally suppress/generate session-output-
+This indicates if the `-quiet`-flag was used on the commandline of ]DBuild. You may use it optionally suppress/generate session-output in your own code (that is executed during the Build-process)
 
-### Classic 
 
-Boolean indicating whether we're building on a Classic-Platform.
+### _isClassic 
+
+Boolean indicating whether we're running on a Classic-Platform. 
+
+**This and the following variables are available for both, DBuild and DTest.**
+
+**NB**: the term "_platform_" refers to the platform that the Code is executed on - not a theoretical "target-platform".
+
+### _is32bit / _is64bit
+
+Booleans indicating the "bitness" of the platform
+
+### _isWin / _isLinux / _isAIX / _isUnix / _isMacOS / _isSolaris
+
+Flags to distinguish the platform.
+
+### _Version
+
+The 4 numbers that form a Dyalog-Version in a numeric vector.
