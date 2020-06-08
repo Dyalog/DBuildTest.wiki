@@ -142,12 +142,12 @@ the values stored in that file will be used. In other words: as long as your tes
 
 The right argument `arg` contains the arguments to `?` as follows:
 
-* If rarg has oone element, it means monadic application of ?rarg[1]
-* Alternative, rarg may have two elements which means rarg[2]?rarg[⌶]
+* If rarg has one element, it means monadic application of `?rarg[1]`
+* Alternative, rarg may have two elements which means `rarg[2]?rarg[1]`
 
 ## Samples
 
-Dyalog uses ]DTest for our own utilities as well, so feel free to study those test and use them as inspiration for your testing:
+Dyalog uses ]DTest for our own utilities as well, so feel free to study these tests and use them as inspiration for your testing:
 
 * [Conga-Tests](https://github.com/Dyalog/conga-apl/tree/master/Tests)
 * [Jarvis](https://github.com/Dyalog/Jarvis/tree/master/Tests)
