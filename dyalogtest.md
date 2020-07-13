@@ -128,9 +128,11 @@ Adds text in txt to the error-log. Optional larg is a prefix (we will add a "`:`
 The value of the verbose-switch can be accessed from a test in the parent-namespace: `##.verbose` to  see if additional (verbose) output was asked for. Do not use `Log` (that would indicate failure!) but rather send
 output to the session using `⎕←'output'`.
 
-## which var for home-path
+### ##.TESTSOURCE
 
-## RandomVal
+Path of the folder where the test is stored.
+
+### RandomVal
 
 `[context]RandomVal arg`
 
