@@ -125,8 +125,8 @@ Adds text in txt to the error-log. Optional larg is a prefix (we will add a "`:`
 
 ### halt (boolean flag)
 
-Halt on error? (0=Yes, 1=No). 
-NB: the value is the opposite of what you might intuitively expect. This is intentionally as it allows the shorter way of writing `:trap ##.halt/0` which is recommended to conditionally disable your internal trapping, if you want to allow inspection of the code on error (if executing with the `-h`-Switch).
+Halt on error? (1=Yes, 0=No). 
+This allows writing `:trap (~##.halt)/0` which is recommended to conditionally disable your internal trapping, if you want to allow inspection of the code on error (if executing with the `-h`-Switch).
 
 ### verbose (boolean flag)
 
