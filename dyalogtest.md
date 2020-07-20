@@ -92,7 +92,7 @@ By default, the tests will be executed in random order (to detect undesired poss
 
 ## The Test-DSL
 
-We provide additional functions available when tests are run to facilitate easier comparison against reference-results.
+We make additional functions available when tests are run to facilitate easier comparison against reference-results. The are mostly defined in the (temporary) namespace the test executes in. You can also access "system-variables" (of the ]DTest-System) by referring to the parent namespace `##`. Likely candidates are included in this documentation.
 
 ### Match
 
@@ -123,6 +123,11 @@ This function adds the text to the test's log and returns the left argument. If 
 
 Adds text in txt to the error-log. Optional larg is a prefix (we will add a "`:`" to separate that.)
 
+### halt (boolean flag)
+
+Halt on error? (0=Yes, 1=No). 
+NB: the value is the opposite of what you might intuitively expect. This is intentionally as it allows the shorter way of writing `:trap ##.halt/0` which is recommended to conditionally disable your internal trapping, if you want to allow inspection of the code on error (if executing with the `-h`-Switch).
+
 ### verbose (boolean flag)
 
 The value of the verbose-switch can be accessed from a test in the parent-namespace: `##.verbose` to  see if additional (verbose) output was asked for. Do not use `Log` (that would indicate failure!) but rather send
@@ -131,6 +136,10 @@ output to the session using `⎕←'output'`.
 ### ##.TESTSOURCE
 
 Path of the folder where the test is stored.
+
+### ##.DYALOG
+
+Path to the interpreter's home-directory. (No trailing backslash)
 
 ### RandomVal
 
