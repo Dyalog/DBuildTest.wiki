@@ -11,5 +11,5 @@ The following optional modifiers are supported:
 * `-TestClassic`: check imported code for compatibility with classic editions (charset, not language-features!) (optionally specify the lowest version that should be checked.)
 
 Additional information:
-  * [Format of a Build-File](./Buildfile)
+  * [Format of a Build-File](./The-format-of-a-.dyalogbuild-file)
   * [Useful variables & tools](./DBuild:-useful-variables-and-tools)
