@@ -1,4 +1,3 @@
 # ⎕SAVE in the build-process
 
-If the switch `save` or the optional corresponding argument of `TARGET` is used, the built workspace is saved - which is an essential requirement in automated build-process. Unfortunately `⎕SAVE` can't be used.
-
+If the switch `save` or the optional corresponding argument of `TARGET` is used, the built workspace is saved - which is an essential requirement in automated build-process. Unfortunately `⎕SAVE` [can't be used](http://mantis.dyalog.com/view.php?id=18008), so a workaround has been established which enqueues they keystrokes to execute a )SAVE-Command in the session while temporarily terminating execution (it is then resumed by calling `]DBuild` in a special mode which we won't talk about here).
