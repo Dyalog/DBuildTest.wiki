@@ -143,8 +143,8 @@ Path to the interpreter's home-directory. (No trailing backslash)
 
 `[context]RandomVal arg`
 
-Random numbers are useful when you want to test functions against carying input. However, it might be challenging to reproduce errors that only occur
-with certain input. This function provides a way to generate random errors that allow for easy reproduction of an error: all results will be stored
+Random numbers are useful when you want to test functions against varying input. However, it might be challenging to reproduce errors that only occur
+with certain input. This function provides a way to generate random numbers that allow for easy reproduction of an error: all results will be stored
 in a file (named `context.rng.txt` with context being optional with a default related to ⎕SI and ⎕LC.) All `*.rng.txt`-files will be deleted
 when a suite executed successfully - otherwise they will be kept. When the function is called and a corresponding `.rng.txt`-file is found,
 the values stored in that file will be used. In other words: as long as your test fails, it will use the same random numbers.
