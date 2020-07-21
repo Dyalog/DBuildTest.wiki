@@ -1,6 +1,6 @@
 * [Compatibility](./Compatibility)
 * [DBuild](./DBuild)
   * [Format of a Build-File](./Buildfile)
-  * [Useful variables & tools](.//DBuild:-useful-variables-and-tools)
+  * [Useful variables & tools](./DBuild:-useful-variables-and-tools)
 * [DTest](./DTest)
   * [Writing tests](./Writing-tests)
