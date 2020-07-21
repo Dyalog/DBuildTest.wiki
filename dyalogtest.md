@@ -161,5 +161,4 @@ The right argument `arg` contains the arguments to `?` as follows:
 Dyalog uses ]DTest for our own utilities as well, so feel free to study these tests and use them as inspiration for your testing:
 
 * [Conga-Tests](https://github.com/Dyalog/conga-apl/tree/master/Tests)
-* [Jarvis](https://github.com/Dyalog/Jarvis/tree/master/Tests)
 * [Isolates](https://github.com/Dyalog/isolate/tree/master/Tests)
