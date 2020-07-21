@@ -1,5 +1,3 @@
-# Writing tests
-
 ## How to test
 
 Following the philosophy of [unit testing](https://en.wikipdia.org/wiki/Unit_testing), you will normally write one or more tests
