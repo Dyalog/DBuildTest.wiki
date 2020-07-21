@@ -1,5 +1,3 @@
-# The format of a .dyalogbuild file
-
 Each non-empty line of a DyalogBuild script has the following syntax:
 **INSTRUCTION** : argument, Parameter1=value1, Parameter2=value2,...
 Comment-lines starting with `⍝` are also supported.
