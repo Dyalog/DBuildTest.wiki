@@ -12,4 +12,4 @@ The following optional modifiers are supported:
 
 Additional information:
   * [Format of a Build-File](./Buildfile)
-  * [Useful variables & tools](./VarsAndTools)
+  * [Useful variables & tools](./DBuild:-useful-variables-and-tools)
