@@ -25,5 +25,4 @@ The following switches and modifiers can be used to control the behaviour:
 * `-trace`:  set stop on line 1 of each test function
 * `-verbose`: display more status messages while running
 * `-order=0|1|"NumVec"`: control sequence of tests (default 0: random; 1:sequential;"NumVec":order) ([TecNote](TecNote-OrderOfTests))
-* `-init`: if specified test-file wasn't found, it will be initialised with a template
-              r,←⊂''
+* `-init`: if specified test-file (.dyalog or .dyalogtest) wasn't found, it will be initialised with a template.
