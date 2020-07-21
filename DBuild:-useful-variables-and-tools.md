@@ -1,5 +1,3 @@
-# DBuild: useful variables and tools
-
 We don't want to "pollute" the namespace that we're building with your script, so all variables and functions discussed here will be assigned and live in the namespace where `DBuild` is executed in. You can refer to it in your code using `1⊃⎕RSI`. It is common practice in Dyalog to assign that to variable, i.e. `db←1⊃⎕RSI ⍝ DBuild's home`, and then refer
 to it using that name, ie. `db.quiet`.
 
