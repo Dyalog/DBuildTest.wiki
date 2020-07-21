@@ -1,0 +1,29 @@
+]DTest can be used to perform automated testing (thus supporting continuous integration).
+
+The simplest form of a test is a `.dyalog`-file containing a [test-function](https://github.com/Dyalog/DBuildTest/wiki/Dyalogtest#writing-a-test). Typically you will not write a few large test-functions but rather many small test-fns that focus on testing one specific function per test-fn.
+
+Tests or [test-suites](./Writing-tests#tests-vs-test-suite) are executed by launching `]DTest <arg>`. 
+`arg` is one of:
+* ns: namespace in the current workspace
+* file: a .dyalog file containing a namespace or a test-fn
+* path: path to directory containing functions in .dyalog files
+
+
+The following switches and modifiers can be used to control the behaviour:
+
+* `-clear[=n]`:  clear ws before running tests (optionally delete nameclass `n` only)
+* `-tests=`: comma-separated list of tests to run
+* `-halt`: halt on error rather than log and continue
+* `-filter=String`: only run functions whose name start with filter
+* `-quiet`: qa mode: only output actual errors
+* `-repeat=n`:  repeat test n times
+* `-setup=fn`:  run the function fn before any tests (by default, if a folder or a `.dyalog`-file is given in `arg` , all functions whose names being with `setup_` will be used.
+* `-suite=file`: run tests defined by a [.dyalogtest](https://github.com/Dyalog/DBuildTest/wiki/Writing-tests#tests-vs-test-suite) file
+* `-teardown=fn`: run the function fn after all tests
+* `-timeout=n`:  sets a timeout. Seconds after which test(suite)s will be terminated. (Default=0 means: no timeout)
+* `-ts`: add timestamp (no date) to logged messages
+* `-trace`:  set stop on line 1 of each test function
+* `-verbose`: display more status messages while running
+* `-order=0|1|"NumVec"`: control sequence of tests (default 0: random; 1:sequential;"NumVec":order) ([TecNote](TecNote-OrderOfTests))
+* `-init`: if specified test-file wasn't found, it will be initialised with a template
+              r,←⊂''
