@@ -1,6 +1,6 @@
 * [Compatibility](./Compatibility)
 * [DBuild](./DBuild)
-  * [Format of a Build-File](./Buildfile)
+  * [Format of a Build-File](./The-format-of-a-.dyalogbuild-file)
   * [Useful variables & tools](./DBuild:-useful-variables-and-tools)
 * [DTest](./DTest)
   * [Writing tests](./Writing-tests)
