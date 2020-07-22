@@ -28,6 +28,12 @@ Booleans indicating the "bitness" of the platform
 
 Flags to distinguish the platform.
 
+### _DotNet
+
+* 0: not found
+* 1: .net Framework
+* 2: .Net Core
+
 ### _Version
 
 The 4 numbers that form a Dyalog-Version in a numeric vector.
