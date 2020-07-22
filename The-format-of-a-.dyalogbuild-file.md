@@ -120,7 +120,17 @@ Executes the APL expression "expression" only if ]DBuild was called with the -pr
   
 `DEFAULTS : "expression"`
 
-Executes the APL expression "expression" in each namespace created or accessed by the NS instruction.
+Executes the APL expression "expression" in each namespace created or accessed by the NS instruction (and in #, of course).
+A build-file may contain multiple DEFAULTS-statements, the expressions will be executed in the sequence they were found. 
+To be very clear:
+````
+DEFAULTS: ⎕IO←0
+NS: MyNS, Target=#.myNS
+DEFAULTS: ⎕IO←1
+NS: MyNS2, Target=#.myNS2
+````
+`⎕IO` will be set to 1 in #,myNS and myNS2.
+
 
 ## TARGET
   
