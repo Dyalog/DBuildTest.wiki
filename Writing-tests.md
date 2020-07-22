@@ -92,13 +92,12 @@ By default, the tests will be executed in random order (to detect undesired poss
 
 We make additional functions available when tests are run to facilitate easier comparison against reference-results. The are mostly defined in the (temporary) namespace the test executes in. You can also access "system-variables" (of the ]DTest-System) by referring to the parent namespace `##`. Likely candidates are included in this documentation.
 
-### Match
+### Check
 
-`bool←expect Match got`
+`bool←expect Check got`
 
-This function can be used to compare the exepected result of a function execution to the actual result.
-If the command-line switch "-halt" is used, it will suspend execution when it finds that `expect≢got`. (If the values are small (less than 200 bytes), they will be
-shown in the session to facilitate diagnosis.)
+This function can be used to compare the expected result of a function execution to the actual result.
+If the command-line switch "-halt" is used, it will suspend execution when it finds that `expect≢got`. (If the values are small (less than 200 bytes), they will be shown in the session to facilitate diagnosis.)
 
 ### IsNotElementOf
 
