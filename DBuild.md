@@ -2,7 +2,7 @@ DBuild processes scripts (in text-files with extension `.dyalogbuild`) to build 
 The argument to the `]DBuild`-Usercommand is the name of a buildfile.
 
 The following optional modifiers are supported:
-* `-clear`: expunge all objects. Optionally restrict this to *N*amespaces and/or *C*lasses by using syntax `-clear=NC`
+* `-clear`: expunge all objects. Optionally restrict this to all elements of selected nameclass[es] with `-clear=NC`
 * `-production`: remove links to source files
 * `-quiet`: only output actual errors
 * `-halt`:  halt on error rather than log and continue
