@@ -100,11 +100,11 @@ This function can be used to compare the expected result of a function execution
 If the command-line switch "-halt" is used, it will suspend execution when it finds that `expect≢got`. (If the values are small (less than 200 bytes), they will be shown in the session to facilitate diagnosis.)
 **NB**: the result will be *0* if `⍺≡⍵` and 1 if they differ!
 
-### IsNotElementOf
+### IsNotElement
 
-`bool←got IsNotElementOf expected_list`
+`bool←got IsNotElement expected_list`
 
-There might be cases in which you do not expect one specific result, but rather would look for one of several possible outcomes. While that could also be emulate with statements like `1 Match(res∊A B C)`, you'd loose easy access to the "got-part" when examing failures. Therefore we provide this function which makes it easier to check for membership - or better: non-membership.
+There might be cases in which you do not expect one specific result, but rather would look for one of several possible outcomes. While that could also be emulate with statements like `1 Check(res∊A B C)`, you'd loose easy access to the "got-part" when examining failures. Therefore we provide this function which makes it easier to check for membership - or better: non-membership.
 
 The left argument is expected to be a scalar and anything with `≢>1` will automatically be nested, so you can use expressions such as `'one' IsNotElement 'one' 'two' 'three'`
 without needing nesting of ⍺.
