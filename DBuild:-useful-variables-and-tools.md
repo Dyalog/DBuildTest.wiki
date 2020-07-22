@@ -11,6 +11,10 @@ The `path`-variable contains the name of the folder that contains the currently 
 
 This indicates if the `-quiet`-flag was used on the commandline of ]DBuild. You may use it optionally suppress/generate session-output in your own code (that is executed during the Build-process)
 
+## Common variables
+
+The following variables are available to DBuild and DTest. They contain information about the platform. Note, however, that different namespace-paths might be required to access them (`##` or `db`, as discussed earlier).
+**NB**: the term "_platform_" refers to the platform that the Code is executed on - not a theoretical "target-platform".
 
 ### _isClassic 
 
@@ -18,7 +22,6 @@ Boolean indicating whether we're running on a Classic-Platform.
 
 **This and the following variables are available for both, DBuild and DTest.**
 
-**NB**: the term "_platform_" refers to the platform that the Code is executed on - not a theoretical "target-platform".
 
 ### _is32bit / _is64bit
 
