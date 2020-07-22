@@ -20,9 +20,6 @@ The following variables are available to DBuild and DTest. They contain informat
 
 Boolean indicating whether we're running on a Classic-Platform. 
 
-**This and the following variables are available for both, DBuild and DTest.**
-
-
 ### _is32bit / _is64bit
 
 Booleans indicating the "bitness" of the platform
