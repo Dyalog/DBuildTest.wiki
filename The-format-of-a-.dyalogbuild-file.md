@@ -15,6 +15,10 @@ You can continue with any non-alphabetic chars immediately following the name of
 
 Possible INSTRUCTIONs discussed below.
 
+### Warning
+
+The logic is rather "brutal": we're looking for `$` followed by any number of `_`,⎕A,⎕D and replace them with the value the environment returns. There currently is no way to avoid that replacement for usage of `$` in strings. Please submit an [issue](/Dyalog/DBuildTest/issues) if that is a problem.
+
 ## DYALOGBUILD
 
 `DYALOGBUILD :` *nnn*
