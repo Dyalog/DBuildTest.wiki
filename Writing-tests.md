@@ -98,6 +98,7 @@ We make additional functions available when tests are run to facilitate easier c
 
 This function can be used to compare the expected result of a function execution to the actual result.
 If the command-line switch "-halt" is used, it will suspend execution when it finds that `expect≢got`. (If the values are small (less than 200 bytes), they will be shown in the session to facilitate diagnosis.)
+NB: the result will be *0* if `⍺≡⍵` and 1 if `⍺≢⍵`
 
 ### IsNotElementOf
 
