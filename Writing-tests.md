@@ -154,6 +154,10 @@ The right argument `arg` contains the arguments to `?` as follows:
 * If rarg has one element, it means monadic application of `?rarg[1]`
 * Alternative, rarg may have two elements which means `rarg[2]?rarg[1]`
 
+### Common variables
+
+Please refer to [this link](./DBuild:-useful-variables-and-tools#common-variables) for more information about variables that are available for DBuild and DTest.
+
 ## Samples
 
 Dyalog uses ]DTest for our own utilities as well, so feel free to study these tests and use them as inspiration for your testing:
