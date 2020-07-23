@@ -12,17 +12,18 @@ Tests or [test-suites](./Writing-tests#tests-vs-test-suite) are executed by laun
 The following switches and modifiers can be used to control the behaviour:
 
 * `-clear[=n]`:  clear ws before running tests (optionally delete nameclass `n` only)
-* `-tests=`: comma-separated list of tests to run
-* `-halt`: halt on error rather than log and continue
 * `-filter=String`: only run functions whose name start with filter
+* `-halt`: halt on error rather than log and continue
+* `-init`: if specified test-file (.dyalog or .dyalogtest) wasn't found, it will be initialised with a template.
+* `off`: exits APL after running the test. Returncode 20 indicates "no errors", 21 means "test failed". (Any other value (including 0!) would be signalled outside of DTest and indicate other kind of failure!)
+* `-order=0|1|"NumVec"`: control sequence of tests (default 0: random; 1:sequential;"NumVec":order) ([TecNote](TecNote-OrderOfTests))
 * `-quiet`: qa mode: only output actual errors
 * `-repeat=n`:  repeat test n times
 * `-setup=fn`:  run the function fn before any tests (by default, if a folder or a `.dyalog`-file is given in `arg` , all functions whose names being with `setup_` will be used.
 * `-suite=file`: run tests defined by a [.dyalogtest](https://github.com/Dyalog/DBuildTest/wiki/Writing-tests#tests-vs-test-suite) file
 * `-teardown=fn`: run the function fn after all tests
+* `-tests=`: comma-separated list of tests to run
 * `-timeout=n`:  sets a timeout. Seconds after which test(suite)s will be terminated. (Default=0 means: no timeout)
 * `-ts`: add timestamp (no date) to logged messages
 * `-trace`:  set stop on line 1 of each test function
 * `-verbose`: display more status messages while running
-* `-order=0|1|"NumVec"`: control sequence of tests (default 0: random; 1:sequential;"NumVec":order) ([TecNote](TecNote-OrderOfTests))
-* `-init`: if specified test-file (.dyalog or .dyalogtest) wasn't found, it will be initialised with a template.
