@@ -27,3 +27,5 @@ The following switches and modifiers can be used to control the behaviour:
 * `-ts`: add timestamp (no date) to logged messages
 * `-trace`:  set stop on line 1 of each test function
 * `-verbose`: display more status messages while running
+
+Additionally, v1.31 introduced the possibility to provide up to 999 elements in `arg`. Processing these additional elements would then be done by the test itself. Your test-function may use `⍴##.args.Arguments` to see the number of arguments provided. `##.args.Arguments[1]` is used by the ]DTest, the others can be "consumed" as you wish. (As an example, we used this in the [DUI-Tests](https://github.com/Dyalog/DUI/tree/master/QA) to select the test to execute.)
