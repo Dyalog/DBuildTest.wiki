@@ -15,7 +15,7 @@ The following switches and modifiers can be used to control the behaviour:
 * `-filter=String`: only run functions whose name start with filter
 * `-halt`: halt on error rather than log and continue
 * `-init`: if specified test-file (.dyalog or .dyalogtest) wasn't found, it will be initialised with a template.
-* `off`: exits APL after running the test. Returncode 20 indicates "no errors", 21 means "test failed". (Any other value (including 0!) would be signalled outside of DTest and indicate other kind of failure!) If the test(s) failed, a logfile will be created in the same folder as the test.
+* `off`: exits APL after running the test. Returncode 20 indicates "no errors", 21 means "test failed". (Any other value (including 0!) would be signalled outside of DTest and indicate other kind of failure!) If the test(s) failed, a logfile will be created in the same folder as the test. (Same filename as the suite with extension ".log")
 * `-order=0|1|"NumVec"`: control sequence of tests (default 0: random; 1:sequential;"NumVec":order) ([TecNote](TecNote-OrderOfTests))
 * `-quiet`: qa mode: only output actual errors
 * `-repeat=n`:  repeat test n times
