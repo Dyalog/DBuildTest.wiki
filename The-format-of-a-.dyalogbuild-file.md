@@ -68,6 +68,8 @@ A "library utility" is any utility in the folder $DYALOG\Library. These tools ca
 
     Loads APLProcess into `#`.
 
+**NB**: libraries were introduced with Dyalog v16 - so at least v16 will be required to handle LIB-Statement, otherwise DBuild throws an error.
+
 ## CSV
 
 `CSV : pathname, Target=matname[, ColTypes=spec]`
