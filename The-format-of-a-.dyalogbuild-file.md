@@ -131,7 +131,7 @@ NS: MyNS, Target=#.myNS
 DEFAULTS: ⎕IO←1
 NS: MyNS2, Target=#.myNS2
 ````
-`⎕IO` will be set to 1 in #,myNS and myNS2.
+`⎕IO` will be set to 1 in and MyNS2 and to 0 in MyNS.
 
 
 ## TARGET
