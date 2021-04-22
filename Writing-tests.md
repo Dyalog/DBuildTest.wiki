@@ -113,7 +113,7 @@ without needing nesting of ⍺.
 
 `larg←larg Because text`
 
-This function adds the text to the test's log and returns the left argument. If you have a label "`failed`", you can then write `→fail Because'explanation'`.
+This function adds the text to the test's log and returns the left argument. If you have a label "`fail`", you can then write `→fail Because'explanation'`.
 
 ### Log
 
