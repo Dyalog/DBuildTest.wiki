@@ -4,3 +4,4 @@
   * [Useful variables & tools](./DBuild:-useful-variables-and-tools)
 * [DTest](./DTest)
   * [Writing tests](./Writing-tests)
+* [Automating-DBuild-&amp;-DTest](Automating-DBuild-&-DTest)
