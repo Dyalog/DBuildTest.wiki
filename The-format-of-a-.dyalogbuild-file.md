@@ -139,8 +139,27 @@ NS: MyNS2, Target=#.myNS2
 `TARGET : wsname.dws`
 
 Sets the WSID to "wsname.dws" so the workspace is ready to )SAVE.
+TARGET-Instructions are collected internally and are processed after all instructions in the .dyalogbuild-file have been handled and will only be processed if no errors were found processing the file.
+
 Supports optional parameters:
 
-* **save**=0|1 (Default 0): save the workspace after a successfull (=no errors were logged) build.
+* **save**=0|1 (Default 0): save the workspace after a successful (=no errors were logged) build. (This setting can be modified on the commandline using modifier `-save=`)
 * **off**=0|1  (Default=0): )OFF after completion of Build. If errors were logged, a logfile (same name as the `.dyalogbuild`-file with `.log`-extension)
-                          will be created and exit code 1 will be set.
+                          will be created and exit code 1 will be set. (This setting can be modified on the commandline using modifier `-save=`)
+* **type**=`ActiveXControl|InProcessServer|Library|NativeExe|OutOfProcessServer|StandaloneNativeExe`  all files that can be created using the File|Export dialog in the session can also be created using DBuild. The **type** parameter is mandatory when doing so.
+* **flag**=number  Flag is the sum of the following values:
+
+BOUND_CONSOLE   |  2
+BOUND_USEDOTNET |  4
+BOUND_RUNTIME   |  8
+BOUND_XPLOOK    | 32
+
+* **resource** is a filename the contents of which will be inserted as a resource in the bound file (used by ASP.NET)
+* **icon** is the name of an icon file, the contents of which are used as the main icon for the bound file
+* **cmdline** is the command line that is bound in the find and passed to dyalog.dll when the dll is started
+* **details** is a simple text vector which contains a "`;`"-separated list of "`:`"-separated names and values of properties that are to be shown in the  "Details" tab in the Properties dialog which can be opened by right clicking
+ on an executable in Windows Explorer. Note that none of the names or values validated. Note also that the name of the property
+ is not necessarily the name that the program must use ..
+search for "string-name" in https://msdn.microsoft.com/en-us/library/windows/desktop/aa381058(v=vs.85).aspx for more details for executables.
+For .NET assemblies, look at https://msdn.microsoft.com/en-us/library/system.reflection(v=vs.110).aspx;
+any of the classes listed which has a constructor which takes a single string value as its argument should be definable.
