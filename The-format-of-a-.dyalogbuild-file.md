@@ -140,13 +140,14 @@ NS: MyNS2, Target=#.myNS2
 
 Sets the WSID to "wsname.dws" so the workspace is ready to )SAVE.
 TARGET-Instructions are collected internally and are processed after all instructions in the .dyalogbuild-file have been handled and will only be processed if no errors were found processing the file.
+(NB: please be sure to read the [next section](#pitfalls-when-saving-or-building-exe) also if you're interested in savibng under program control!)
 
 Supports optional parameters:
 
 * **save**=0|1 (Default 0): save the workspace after a successful (=no errors were logged) build. (This setting can be modified on the commandline using modifier `-save=`)
 * **off**=0|1  (Default=0): )OFF after completion of Build. If errors were logged, a logfile (same name as the `.dyalogbuild`-file with `.log`-extension)
                           will be created and exit code 1 will be set. (This setting can be modified on the commandline using modifier `-save=`)
-* **type**=`ActiveXControl|InProcessServer|Library|NativeExe|OutOfProcessServer|StandaloneNativeExe`  all files that can be created using the File|Export dialog in the session can also be created using DBuild. The **type** parameter is mandatory when doing so. When using **type**, don't forget to provide the appropriate file extension in the name specified as argument of TARGET.
+* **type**=`ActiveXControl|InProcessServer|Library|NativeExe|OutOfProcessServer|StandaloneNativeExe`  all files that can be created using the File|Export dialog in the session can also be created using DBuild. The **type** parameter is mandatory when doing so. When using **type**, don't forget to provide the appropriate file extension in the name specified as argument of TARGET.  
 * **flag**=number  Flag is the sum of the following values:
 
 BOUND_CONSOLE   |  2
