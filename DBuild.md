@@ -4,7 +4,7 @@ The argument to the `]DBuild`-Usercommand is the name of a buildfile.
 The following optional modifiers are supported:
 * `-clear`: expunge all objects. Optionally restrict this to all elements of selected nameclass[es] with `-clear=NC`
 * `-production`: remove links to source files
-* `-quiet`: only output actual errors
+* `-quiet`: only output actual errors (in other words: DBuild is only quiet as long as things work. Errors will always be shown!)
 * `-halt`:  halt on error rather than log and continue
 * `-save`: save the build workspace (overwrites `TARGET`'s save-option). *NB*: we only save if no errors were logged during Build-process! In order to overwrite a `save`option given with the `TARGET`-Command, use `-save=0`. ([TecNote](Save_TechnicalNotice))
 * `-off`: `)OFF` after completion. If errors were logged, logfile (same basename as the .dyalogbuild-file, with extension `log`) will be created.
