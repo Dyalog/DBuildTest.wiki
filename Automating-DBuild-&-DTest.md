@@ -1,6 +1,6 @@
 While the focus of this documentation is interactive used of DBuild/DTest in the Dyalog session, they can also be used in unattended mode (automated testing or build-processes with CI-Tools).
 
-The easiest way to do that without any more tools I by launching Dyalog with the commandline-parameter "lx=⎕SE.UCMD'DBuild {myfile}.dyalogbuild". (Because of the ⎕-symbol, this will only work with Unicode-Interpreters.)
+The easiest way to do that without any more tools is by launching Dyalog with the commandline-parameter "lx=⎕SE.UCMD'DBuild {myfile}.dyalogbuild". (Because of the ⎕-symbol, this will only work with Unicode-Interpreters.)
 Note that this will require a v18 interpreter.
 
 ## Alternative solution 
@@ -18,4 +18,5 @@ The commandline arguments are:
   Any output that is shown in the session will be collected into a logfile (using path & name you provided in `<NameOfLog>` 
   with a `.sessionlog.txt` extension.
 * `UDEBUG=ON`
-  If you set UDEBUG=ON, any errors will be shown in the session and APL will not ⎕OFF after running the command.
+  If you set UDEBUG=ON, any errors will be shown in the session and APL will not ⎕OFF after running the command. However, as that defeats the
+  purpose of automated testing, this will probably only be used in exotic circumstances (like the ones that triggered the addition of this modifier).
