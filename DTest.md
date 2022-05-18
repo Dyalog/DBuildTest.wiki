@@ -20,6 +20,7 @@ The following switches and modifiers can be used to control the behaviour:
 * `-quiet`: qa mode: only output actual errors
 * `-repeat=n`:  repeat test n times
 * `-setup=fn`:  run the function fn before any tests (by default, if a folder or a `.dyalog`-file is given in `arg` , all functions whose names being with `setup_` will be used.
+* `.successvalue=string`: return value to expect when a test was successfull. (Please read dedicated page for more!)
 * `-suite=file`: run tests defined by a [.dyalogtest](https://github.com/Dyalog/DBuildTest/wiki/Writing-tests#tests-vs-test-suite) file
 * `-teardown=fn`: run the function fn after all tests
 * `-tests=`: comma-separated list of tests to run
