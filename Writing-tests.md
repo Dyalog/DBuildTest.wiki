@@ -100,6 +100,10 @@ This function can be used to compare the expected result of a function execution
 If the command-line switch "-halt" is used, it will suspend execution when it finds that `expect≢got`. (If the values are small (less than 200 bytes), they will be shown in the session to facilitate diagnosis.)
 **NB**: the result will be *0* if `⍺≡⍵` and 1 if they differ!
 
+### Assert _(v1.70)_
+
+`Assert`is the classic fn used in almost all languages when implementing tests. It is also available with DTest. Details on a [dedicated page](../Assert).
+
 ### IsNotElement
 
 `bool←got IsNotElement expected_list`
@@ -152,7 +156,7 @@ the values stored in that file will be used. In other words: as long as your tes
 The right argument `arg` contains the arguments to `?` as follows:
 
 * If rarg has one element, it means monadic application of `?rarg[1]`
-* Alternative, rarg may have two elements which means `rarg[2]?rarg[1]`
+* Alternatively, rarg may have two elements which means `rarg[2]?rarg[1]`
 
 ### Common variables
 
