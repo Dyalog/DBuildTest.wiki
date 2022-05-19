@@ -61,6 +61,14 @@ In Dyalog, we settled on a convention for our own tests to always branch to a la
 * tests will always be executed in a separate "fresh" namespace. So your setup should take care to create the environment without relying of fixed paths - or alternatively
   set up things in `#`.
 
+## v1.70
+
+v1.70 introduced important changes to testing:
+
+* test fns may now also be dfns
+* instead of returning an empty string to indicate "success", a testing fn may also return a boolean or in fact, any value. `.dyalogtest`files have a new specifier which can be used to define the "[SuccessValue](../SuccessValue)". It is also available as a modified when calling ]DTest.
+* the [Assert ](../Assert )fn allows for a simpler structure of test fns
+
 ## Tests vs. Test-Suite
 
 While a given test-fn will perform tests on one unit of your code (or one area of functionality that a given fn provides), several of these tests can be jointly executed through a test-suite. The suite also provides options to define one or more (alternate) setups that the tests will be run against. Expressed in pseudo-code:
