@@ -28,4 +28,5 @@ DTest will report the failing test as shown:
 ````
 (the text "`Error msg computed elsewhere...`" is the actual content of `MyMsg`!)
 
+
 If an assertion fails and the `-halt` modifier was set when ]DTest was called, the execution of `Assert` will halt after detecting the difference and you then have an opportunity to inspect the environment.
