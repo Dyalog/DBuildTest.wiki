@@ -17,3 +17,15 @@ The result of DTest will then be:
        test_assert: Test returned character value = "Assertion failed:  this should not fail with value 0.5+0.5!
        test_assert[7] sink←1 Assert 0.5+0.4                                                                     
 ````
+* finally, the reason for a failing test may not be "static" as in the examples before, but it could be given in a variable. In that case, use `⊢` to separate variable and test:
+````
+       MyMsg⊢1 Assert 2×0.4:
+````
+DTest will report the failing test as shown:
+````
+ test_assert: Test returned character value = "Assertion failed: Error msg computed elsewhere...                               
+       test_assert[12] MyMsg⊢1 Assert 2×0.4:    
+````
+(the text "`Error msg computed elsewhere...`" is the actual content of `MyMsg`!)
+
+If an assertion fails and the `-halt` modifier was set when ]DTest was called, the execution of `Assert` will halt after detecting the difference and you then have an opportunity to inspect the environment.
