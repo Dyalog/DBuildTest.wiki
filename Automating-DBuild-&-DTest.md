@@ -5,11 +5,11 @@ Note that this will require a v18 interpreter.
 
 ## Alternative solution 
 
-A by-product of Dyalog's CITA-Project (Continous Integration Tool for APL) is the [RunCITA](https://github.com/Dyalog/DBuildTest/blob/master/Tests/RunCITA.DWS)workspace which is primarily used within CITA. But we wanted to also support use cases like starting DBuild or DTest from the commandline. (_Don't be confused by the name - while CITA is the general use case, the functionality "execute UCMD" is also accessible without knowing anything about CITA!_)
+A by-product of Dyalog's CITA-Project (Continous Integration Tool for APL) is the [Executor](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS)workspace which is primarily used within CITA. But we wanted to also support use cases like starting DBuild or DTest from the commandline. 
 
-In order to run a user command with RunCITA, follow these steps:
-1. download [RunCITA.dws](https://github.com/Dyalog/DBuildTest/blob/master/Tests/RunCITA.DWS)
-2. commandline: `dyalog RunCITA RunUCMD="<Commandline>" CITA_Log="<NameOfLog>" [UDEBUG=ON]`
+In order to run a user command with Executor, follow these steps:
+1. download [RunCITA.dws](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS)
+2. commandline: `dyalog Executor RunUCMD="<Commandline>" CITA_Log="<NameOfLog>" [UDEBUG=ON]`
 
 The commandline arguments are:
 * `RunUCMD=<Commandline>`
