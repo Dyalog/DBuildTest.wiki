@@ -5,7 +5,7 @@ NB: this will require a v18 unicode interpreter.
 
 ## Alternative solution 
 
-A by-product of Dyalog's CITA-Project (Continous Integration Tool for APL) is the [Executor](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS)workspace which is primarily used within CITA. But we wanted to also support use cases like starting DBuild or DTest from the commandline. 
+A by-product of Dyalog's CITA-Project (Continous Integration Tool for APL) is the [Executor](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS) workspace which is primarily used within CITA. But we wanted to also support use cases like starting DBuild or DTest from the commandline. 
 
 In order to run a user command with Executor, follow these steps:
 1. download [RunCITA.dws](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS)
