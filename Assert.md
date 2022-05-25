@@ -21,7 +21,7 @@ The result of DTest will then be:
 ````
        MyMsg⊢0 Assert rc:
 ````
-Notice that this excerpt from a test that was written as a dfn, features an "empty guard" - they are a valid construct within dfns! (_The `MyMsg⊢` part obviously has no effect on the result, but is an optional notation that enables `Assert` to create a meaningful message about the reason of a failed assertion!_)
+Notice that this excerpt from a test that was written as a dfn, features an "empty guard" - they are a valid construct within dfns! (_The `MyMsg⊢` part obviously has no effect on the result, but is an optional "notational tweak" that enables `Assert` to create a meaningful message about the reason of a failed assertion!_)
 DTest will report the failing test as shown:
 ````
  test_assert: Test returned character value = "Assertion failed: Error msg computed elsewhere...                               
