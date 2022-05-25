@@ -58,7 +58,7 @@ In Dyalog, we settled on a convention for our own tests to always branch to a la
 
 * it is important to notice that the fn `Check` returns TRUE if its arguments do NOT match. This may feel counter-intuitive, but results in clearer code ;)
 * The variable `r` will be updated by the `Because`-function.
-* tests will always be executed in a separate "fresh" namespace. So your setup should take care to create the environment without relying of fixed paths - or alternatively
+* tests will always be executed in a separate "fresh" namespace. So your setup should take care to create the environment without relying on fixed paths - or alternatively
   set up things in `#`.
 
 ## v1.70
