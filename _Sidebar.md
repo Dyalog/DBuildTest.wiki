@@ -6,3 +6,5 @@
   * [Format of a .dyalogtest-File](./The-format-of-a-.dyalogtest-file)
   * [Writing tests](./Writing-tests)
 * [Automating-DBuild-&amp;-DTest](Automating-DBuild-&-DTest)
+* What's new?
+  * [v1.70, May 2022](./v170)
