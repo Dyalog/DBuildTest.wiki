@@ -3,5 +3,6 @@
   * [Format of a Build-File](./The-format-of-a-.dyalogbuild-file)
   * [Useful variables & tools](./useful-variables-and-tools)
 * [DTest](./DTest)
+  * [Format of a .dyalogtest-File](./The-format-of-a-.dyalogtest-file)
   * [Writing tests](./Writing-tests)
 * [Automating-DBuild-&amp;-DTest](Automating-DBuild-&-DTest)
