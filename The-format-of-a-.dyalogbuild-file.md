@@ -79,7 +79,7 @@ Loads the CSV file "pathname" as a matrix called "matname". "spec" corresponds t
   
 ## DATA
 
-`DATA : pathname, Target=namespace[, Format=type[, SetEOL=nl]]`
+`DATA : pathname[, Target=namespace[, Format=type[, SetEOL=nl]]]`
 
 Loads the contents of the file(s) matching the pattern "pathname" into one or more variables in "namespace" (default is #). The variable(s) will be named with the base filename(s).
 
