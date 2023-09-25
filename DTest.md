@@ -1,6 +1,6 @@
 ]DTest can be used to perform automated testing (thus supporting continuous integration).
 
-The simplest form of a test is a `.dyalog`-file containing a [test-function](https://github.com/Dyalog/DBuildTest/wiki/Dyalogtest#writing-a-test). Typically you will not write a few large test-functions but rather many small test-fns that focus on testing one specific function per test-fn.
+The simplest form of a test is a `.dyalog` (or `.aplf`) file containing a [test-function](https://github.com/Dyalog/DBuildTest/wiki/Dyalogtest#writing-a-test). Typically you will not write a few large test-functions but rather many small test-fns that focus on testing one specific function per test-fn.
 
 Tests or [test-suites](./Writing-tests#tests-vs-test-suite) are executed by launching `]DTest <arg>`. 
 `arg` is one of:
