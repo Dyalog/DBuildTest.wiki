@@ -13,7 +13,7 @@ The following switches and modifiers can be used to control the behaviour:
 
 * `-clear[=n]`:  clear ws before running tests (optionally delete nameclass `n` only)
 * `-coverage`:  enable analysis of code coverage
-* `-filter=String`: only run functions whose name start with filter
+* `-filter=String`: only run functions whose name start with filter (accepts wildcards `*` and *?`)
 * `-halt`: halt on error rather than log and continue
 * `-init`: if specified test-file (.dyalog or .dyalogtest) wasn't found, it will be initialised with a template.
 * `-loglvl`:  control which log files we create (if value of "-off" > 0)
