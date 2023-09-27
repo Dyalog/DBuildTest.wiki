@@ -6,7 +6,7 @@ Tests or [test-suites](./Writing-tests#tests-vs-test-suite) are executed by laun
 `arg` is one of:
 * ns: namespace in the current workspace
 * file: a .dyalog file containing a namespace or a test-fn
-* path: path to directory containing functions in .dyalog files
+* path: path to directory containing functions in .dyalog or .aplf files
 
 
 The following switches and modifiers can be used to control the behaviour:
