@@ -24,13 +24,16 @@ return a result which can either be a
 
     A discussion of the [test-DSL](#the-test-dsl) follows in a separate section below.
 
+    NB: the `SuccessValue` modifier allows setting alternate results to associate with successful tests. (It can also be used as a
+    directive in .dyalogtest files)
+
 * **teardown**: removal of everything that was setup for the tests.
 
 Note that the exact same "3-step-policy" applies to [test-suites](#tests-vs.-test-suite).
 
 ## Writing a test
 
-A test-fn has to be a monadic fn that returns a result (it is recommended to use the variable `r` for the result). So the header needs to be
+A test-fn has to be a monadic fn that returns a result (it is recommended to use the variable `r` for the result as DSL statements such as `Because` refer to it). So the header needs to be
 
 ````apl
 ∇ r←MyTest sink
@@ -86,7 +89,7 @@ r←''
 ⍎¨TEARDOWN
 ````
 
-As you see, all tests are executed against all setups.
+As you see, all tests are executed against all setups (read next section for details about sequence of tests).
 
 A suite is a text-file with the extension `.dyalogtest`. It contains the "master-design" of tests: setup-routines, selection of tests and
 finally one or more teardown-functions which make sure that tests will leave an empty sandbox behind: it is important to ensure that all external links, i.e. file-ties,
@@ -94,11 +97,16 @@ are properly closed.
 
 ### Order of tests
 
-By default, the tests will be executed in random order (to detect undesired possible side-effects and dependencies between them.)
+By default, tests and setups will each be executed in random order (to detect undesired possible side-effects and dependencies between them). 
+The `order` modifier of ]DTest gives you control over the order of execution:
+- `order=0`  => random order 
+- `order=1`  => alphabetical order
+- `order="_a b c_"`  => specify desired order directly (note that this can not be used to control the number of tests executed - we will always execute all neccessary tests)
+
 
 ## The Test-DSL
 
-We make additional functions available when tests are run to facilitate easier comparison against reference-results. The are mostly defined in the (temporary) namespace the test executes in. You can also access "system-variables" (of the ]DTest-System) by referring to the parent namespace `##`. Likely candidates are included in this documentation.
+We make additional functions available when tests are run to facilitate easier comparison against reference-results. They are mostly defined in the (temporary) namespace the test executes in. You can also access "system-variables" (of the ]DTest-System) by referring to the parent namespace `##`. Likely candidates are included in this documentation.
 
 ### Check
 
@@ -125,7 +133,7 @@ without needing nesting of ⍺.
 
 `larg←larg Because text`
 
-This function adds the text to the test's log and returns the left argument. If you have a label "`fail`", you can then write `→fail Because'explanation'`.
+This function adds the text to the test's log (in  and returns the left argument. If you have a label "`fail`", you can then write `→fail Because'explanation'`.
 
 ### Log
 
