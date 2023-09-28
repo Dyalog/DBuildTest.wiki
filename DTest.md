@@ -20,7 +20,7 @@ The following switches and modifiers can be used to control the behaviour:
 
                            1={base}.log: errors
                            2={base}.warn.log warnings
-                           4={base}.warn.log info
+                           4={base}.info.log info
                            8={base}.session.log
                           16={base}.session.log ONLY if test failed
                           32={base}.log.json: machine-readable results
