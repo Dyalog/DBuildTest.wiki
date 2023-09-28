@@ -139,7 +139,15 @@ This function adds the text to the test's log (in  and returns the left argument
 
 `[larg]Log txt`
 
-Adds text in txt to the error-log. Optional larg is a prefix (we will add a "`:`" to separate that.)
+Adds text in txt to the error-log. Optional larg is a prefix (we will add a "`:`" to separate that) or a vector with options in name/value pairs:   
+
+* `Prefix` - a text that is prefixed to the txt you logged (separated by `:`)
+* `Type`: one of `I|W|E` to indicate the type of message you're logging:
+
+   * **I**nformation
+   * **W**arning
+   * **E**rror
+ 
 
 ### halt (boolean flag)
 
