@@ -1,15 +1,18 @@
 While the focus of this documentation is interactive used of DBuild/DTest in the Dyalog session, they can also be used in unattended mode (automated testing or build-processes with CI-Tools).
 
-The easiest way to do that without any more tools is by launching Dyalog with the commandline-parameter "lx=⎕SE.UCMD'DBuild {myfile}.dyalogbuild". 
-NB: this will require a v18 unicode interpreter.
+The easiest way to do that without any more tools is by launching Dyalog with the commandline-parameter "LX=⎕SE.UCMD'DBuild {myfile}.dyalogbuild". 
+(DTest can be called in the same way!)
+NB: this will require a v18 unicode interpreter (or better).
 
 ## Alternative solution 
 
-A by-product of Dyalog's CITA-Project (Continous Integration Tool for APL) is the [Executor](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS) workspace which is primarily used within CITA. But we wanted to also support use cases like starting DBuild or DTest from the commandline. 
+NB: This approach alsl works on classic interpreters.
+
+A by-product of Dyalog's CITA-Project (Continous Integration Tool for APL) is the [lx](https://github.com/Dyalog/DBuildTest/blob/master/Tests/lx.dws) workspace which is primarily used within CITA. But we wanted to also support use cases like starting DBuild or DTest from the commandline. 
 
 In order to run a user command with Executor, follow these steps:
-1. download [RunCITA.dws](https://github.com/Dyalog/DBuildTest/blob/master/Tests/Executor.DWS)
-2. commandline: `dyalog Executor RunUCMD="<Commandline>" CITA_Log="<NameOfLog>" [UDEBUG=ON]`
+1. download [lx.dws](https://github.com/Dyalog/DBuildTest/blob/master/Tests/lx.dws)
+2. commandline: `dyalog lx RunUCMD="<Commandline>" CITA_Log="<NameOfLog>" [UDEBUG=ON]`
 
 The commandline arguments are:
 * `RunUCMD=<Commandline>`
