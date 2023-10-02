@@ -63,6 +63,7 @@ In Dyalog, we settled on a convention for our own tests to always branch to a la
 * The variable `r` will be updated by the `Because`-function.
 * tests will always be executed in a separate "fresh" namespace. So your setup should take care to create the environment without relying on fixed paths - or alternatively
   set up things in `#`.
+* `Check` (as well as `Assert`) internally uses `≡` for comparisons
 
 ## v1.70
 
