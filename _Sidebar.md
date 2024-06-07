@@ -4,9 +4,11 @@
   * [Useful variables & tools](./useful-variables-and-tools)
 * [DTest](./DTest)
   * [Format of a .dyalogtest-File](./The-format-of-a-.dyalogtest-file)
+  * [CodeCoverage](./DTest-and-CodeCoverage)
   * [Writing tests](./Writing-tests)
 * [Automating-DBuild-&amp;-DTest](Automating-DBuild-&-DTest)
 * [FAQ](./FAQ)
 * What's new?
   * [v1.70, May 2022](./v170)
   * [v1.84, Sept 2023](./v184)
+  * [v1.87, June 2024](./v187)
