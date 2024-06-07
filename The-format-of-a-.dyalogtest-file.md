@@ -1,15 +1,20 @@
 A `.dyalogtest` file is a text file that contains declarations describing a test suite (a collection of tests, optionally prepared by executing setup code and optionally completed by running teardown fn(s)).
 The format is `{item}:{value}[,{options}]` (casing is irrelevant), options depend on the item. Items of a `.dyalogtest` file are:
+
+## General settings
 * `DyalogTest` (mandatory) - numeric, gives the minimum version of DTest that the suite requires
 * `ID` (optional) - charvec
 * `Description` (optional) - charvec, might be interesting for others and is printed on screen when test is run
-* `SuccessValue` (optional) - charvec, defines the return value of a successful test. ([more](./SuccessValue))
-* `AlertIfCoverageBelow` (optional) - numeric, defines a threshold that will be checked against when running Coverage tests. Useful if you want to make sure that coverage never goes below a certain value that you already achieved.
-* `CodeCoverage_Subject` (optional) - charvec, points to the subject of coverage tests (by default, all namespaces below # will be observed)
-* `CodeCoverage_Ignore` (optional) - charvec, contains names of namespaces to ignore in Coverage-Analysis. (NB: these 3 parameters are only considered when coverage analysis is done. To enable coverage analysis when running tests, use the `-coverage` modifier.
 * `Setup` (optional) - charvec, name of setup to run before executing test (if multiple entries exist, DTest will run all tests against all setups!
 * `Test` (mandatory) - charvec, name of a test function
 * `Teardown` (optional) - charvec, name of the teardown function that is run when all tests are executed (this can "undo" what Setup did - mostly relevant wrt to external things such as DB Connections, file ties etc.)
+
+## Coverage analysis
+* `SuccessValue` (optional) - charvec, defines the return value of a successful test. ([more](./SuccessValue))
+* `CodeCoverage_Subject` (optional) - charvec, points to the subject of coverage tests (by default, all namespaces below # will be observed)
+* `CodeCoverage_Ignore` (optional) - charvec, contains names of namespaces to ignore in Coverage-Analysis. (NB: these 3 parameters are only considered when coverage analysis is done. To enable coverage analysis when running tests, use the `-coverage` modifier.
+* `AlertIfCoverageBelow` (optional) - numeric, defines a threshold that will be checked against when running Coverage tests. Useful if you want to make sure that coverage never goes below a certain value that you already achieved.
+
 
 Additionally, `.dyalogtest` files can be commented using APL-Comments (with the "lamp" symbol `⍝`)
 
