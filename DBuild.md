@@ -9,6 +9,7 @@ The following optional modifiers are supported:
 * `-save`: save the build workspace (overwrites `TARGET`'s save-option). *NB*: we only save if no errors were logged during Build-process! In order to overwrite a `save`option given with the `TARGET`-Command, use `-save=0`. ([TecNote](Save_TechnicalNotice))
 * `-off`: `)OFF` after completion. If errors were logged, logfile (same basename as the .dyalogbuild-file, with extension `log`) will be created.
 * `-TestClassic`: check imported code for compatibility with classic editions (charset, not language-features!) (optionally specify the lowest version that should be checked.)
+* `-nosource`: * remove links to source files before saving (neccessary when build workspace will be loaded in varying environments/editions)
 
 Additional information:
   * [Format of a Build-File](./The-format-of-a-.dyalogbuild-file)
