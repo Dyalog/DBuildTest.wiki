@@ -28,7 +28,7 @@ The following switches and modifiers can be used to control the behaviour:
 
 * `-off`: exits APL after running the test. Returncode 20 indicates "no errors", 21 means "test failed". (Any other value (including 0!) would be signaled outside of DTest and indicate other kind of failure!) If the test(s) failed, a logfile will be created in the same folder as the test. (Same filename as the suite with extension ".log")
 * `-order=0|1|"NumVec"`: control sequence of tests (default 0: random; 1:sequential;"NumVec":order) ([TecNote](../Techical-Note-on-the-order-of-tests))
-* `-quiet`: qa mode: only output actual errors
+* `-quiet[=n]`: only output actual errors (quiet=2 only writes them to log, not into session)
 * `-repeat=n`:  repeat test n times
 * `-setup=fn`:  run the function fn before any tests (by default, if a folder or a `.dyalog`-file is given in `arg` , all functions whose names being with `setup_` will be used.
 * `-successvalue=string`: return value to expect when a test was successful. (Please read [dedicated page](../SuccessValue) for more!)  (V1.70)
